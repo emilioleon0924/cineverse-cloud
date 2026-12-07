@@ -86,10 +86,15 @@ Cada carpeta tiene un README con la checklist de lo que pide la especificación.
 
 - [x] Módulo 1 — XML, XPath y XQuery
 - [x] Módulo 2 — MongoDB y MQL
-- [ ] Módulo 3 — Neo4j y Cypher
+- [x] Módulo 3 — Neo4j y Cypher
 - [ ] Módulo 4 — Sharding, Replica Set y CAP
 - [ ] Módulo 5 — Integración y demostración
 
 ## Equipo
 
-- José Emilio León Cruz — LIS-701
+| Integrante | Matrícula |
+|---|---|
+| José Emilio León Cruz | — |
+| Rafael Alejandro Beltran Santos | zs23017374 |
+
+Grupo LIS-701 · Bases de Datos No Convencionales
