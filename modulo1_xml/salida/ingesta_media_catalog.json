@@ -1,0 +1,263 @@
+[
+  {
+    "_id": "M6",
+    "title": "La Ultima Frecuencia",
+    "year": 2025,
+    "genres": [
+      "Sci-Fi",
+      "Misterio"
+    ],
+    "critic_score": 8.7,
+    "duration_min": 117,
+    "distributor": "Aurora Films",
+    "director": {
+      "person_id": "P2",
+      "name": "Tomas Ibarra",
+      "award": "Saturn"
+    },
+    "cast": [
+      {
+        "person_id": "P13",
+        "name": "Camila Ferrer",
+        "character": "Operadora Luz"
+      },
+      {
+        "person_id": "P14",
+        "name": "Iván Medina",
+        "character": "Teniente Barrios"
+      }
+    ],
+    "tech_specs": {
+      "video": {
+        "resolution": "4K-HDR",
+        "codec": "AV1"
+      },
+      "audio": [
+        {
+          "language": "es-MX",
+          "format": "Dolby Atmos"
+        },
+        {
+          "language": "pt-BR",
+          "format": "5.1"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "M2",
+    "title": "Sombras Ciberneticas",
+    "year": 2025,
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "critic_score": 7.9,
+    "duration_min": 133,
+    "distributor": "Nebula Studios",
+    "director": {
+      "person_id": "P3",
+      "name": "Kenji Morita"
+    },
+    "cast": [
+      {
+        "person_id": "P15",
+        "name": "Lucas Bennett",
+        "character": "Agente Kade"
+      },
+      {
+        "person_id": "P16",
+        "name": "Aiko Tanaka",
+        "character": "Yumi"
+      }
+    ],
+    "tech_specs": {
+      "video": {
+        "resolution": "4K-HDR",
+        "codec": "HEVC"
+      },
+      "audio": [
+        {
+          "language": "en-US",
+          "format": "Dolby Atmos"
+        },
+        {
+          "language": "ja-JP",
+          "format": "5.1"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "M1",
+    "title": "Odisea Interestelar",
+    "year": 2024,
+    "genres": [
+      "Sci-Fi",
+      "Aventura"
+    ],
+    "critic_score": 8.4,
+    "duration_min": 142,
+    "distributor": "Aurora Films",
+    "director": {
+      "person_id": "P1",
+      "name": "Elena Rostova",
+      "award": "Hugo"
+    },
+    "cast": [
+      {
+        "person_id": "P10",
+        "name": "Mariana Solís",
+        "character": "Capitana Ríos"
+      },
+      {
+        "person_id": "P11",
+        "name": "Daniel Ortega",
+        "character": "Ingeniero Vance"
+      }
+    ],
+    "tech_specs": {
+      "video": {
+        "resolution": "4K-HDR",
+        "codec": "HEVC"
+      },
+      "audio": [
+        {
+          "language": "es-MX",
+          "format": "Dolby Atmos"
+        },
+        {
+          "language": "en-US",
+          "format": "Dolby Atmos"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "M3",
+    "title": "Horizonte Cero",
+    "year": 2023,
+    "genres": [
+      "Sci-Fi",
+      "Drama"
+    ],
+    "critic_score": 8.1,
+    "duration_min": 128,
+    "distributor": "Aurora Films",
+    "director": {
+      "person_id": "P1",
+      "name": "Elena Rostova",
+      "award": "Nebula"
+    },
+    "cast": [
+      {
+        "person_id": "P12",
+        "name": "Renata Uribe",
+        "character": "Dra. Kaplan"
+      }
+    ],
+    "tech_specs": {
+      "video": {
+        "resolution": "1080p",
+        "codec": "H.264"
+      },
+      "audio": [
+        {
+          "language": "es-MX",
+          "format": "Stereo"
+        },
+        {
+          "language": "en-US",
+          "format": "5.1"
+        }
+      ]
+    }
+  },
+  {
+    "_id": "M8",
+    "title": "El Ultimo Guardian",
+    "year": 2023,
+    "genres": [
+      "Accion",
+      "Aventura"
+    ],
+    "critic_score": 7.8,
+    "duration_min": 136,
+    "distributor": "Andes Media",
+    "director": {
+      "person_id": "P6",
+      "name": "Sebastian Rengifo"
+    },
+    "cast": [
+      {
+        "person_id": "P11",
+        "name": "Daniel Ortega",
+        "character": "Guardián Ares"
+      },
+      {
+        "person_id": "P13",
+        "name": "Camila Ferrer",
+        "character": "Nara"
+      }
+    ],
+    "tech_specs": {
+      "video": {
+        "resolution": "4K-HDR"
+      },
+      "audio": [
+        {
+          "language": "es-MX",
+          "format": "Dolby Atmos"
+        },
+        {
+          "language": "en-US",
+          "format": "Dolby Atmos"
+        }
+      ],
+      "subtitles": [
+        "pt-BR"
+      ]
+    }
+  },
+  {
+    "_id": "M10",
+    "title": "Mareas de Plata",
+    "year": 2020,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "critic_score": 8.3,
+    "duration_min": 121,
+    "distributor": "Pacifico Distribucion",
+    "director": {
+      "person_id": "P4",
+      "name": "Lucia Varela",
+      "award": "Ariel"
+    },
+    "cast": [
+      {
+        "person_id": "P18",
+        "name": "Paula Montes",
+        "character": "Elena"
+      },
+      {
+        "person_id": "P19",
+        "name": "Jorge Lara",
+        "character": "Tomás"
+      }
+    ],
+    "tech_specs": {
+      "video": {
+        "resolution": "1080p",
+        "codec": "H.264"
+      },
+      "audio": [
+        {
+          "language": "es-MX",
+          "format": "5.1"
+        }
+      ]
+    }
+  }
+]

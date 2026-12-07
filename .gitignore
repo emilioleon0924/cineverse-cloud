@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secretos
+.env
+
+# Sistema
+.DS_Store
+
+# Datos locales de Docker (si se montan volúmenes en la carpeta)
+data/
+
+# Archivos temporales de Office
+~$*

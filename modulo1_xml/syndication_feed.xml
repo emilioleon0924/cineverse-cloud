@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Archivo de sindicación del catálogo de Cineverse Cloud.
+  10 películas de 4 distribuidoras. Los id (M1-M10, P1-P20) son los mismos
+  que se usan en MongoDB (media_catalog) y en Neo4j (cineverse_graph).
+
+  Cada distribuidora envía un esquema ligeramente distinto (heterogéneo):
+    - Nebula Studios agrega <idioma_original> y <clasificacion>.
+    - Andes Media agrega <subtitulos> y omite <codec> en el video.
+    - Pacifico Distribucion agrega <clasificacion> y <sinopsis>.
+  Las consultas solo dependen de los elementos comunes.
+-->
+<catalogo_sindicacion fecha="2026-12-06">
+
+  <distribuidora nombre="Aurora Films" pais="MX">
+    <pelicula id="M1">
+      <titulo>Odisea Interestelar</titulo>
+      <anio>2024</anio>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Aventura</genero>
+      </generos>
+      <calificacion_critica>8.4</calificacion_critica>
+      <duracion_min>142</duracion_min>
+      <director id="P1" premio="Hugo">Elena Rostova</director>
+      <reparto>
+        <actor id="P10" personaje="Capitana Ríos">Mariana Solís</actor>
+        <actor id="P11" personaje="Ingeniero Vance">Daniel Ortega</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="4K-HDR" codec="HEVC"/>
+        <audio idioma="es-MX" formato="Dolby Atmos"/>
+        <audio idioma="en-US" formato="Dolby Atmos"/>
+      </especificaciones>
+    </pelicula>
+
+    <pelicula id="M3">
+      <titulo>Horizonte Cero</titulo>
+      <anio>2023</anio>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Drama</genero>
+      </generos>
+      <calificacion_critica>8.1</calificacion_critica>
+      <duracion_min>128</duracion_min>
+      <director id="P1" premio="Nebula">Elena Rostova</director>
+      <reparto>
+        <actor id="P12" personaje="Dra. Kaplan">Renata Uribe</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="1080p" codec="H.264"/>
+        <audio idioma="es-MX" formato="Stereo"/>
+        <audio idioma="en-US" formato="5.1"/>
+      </especificaciones>
+    </pelicula>
+
+    <pelicula id="M6">
+      <titulo>La Ultima Frecuencia</titulo>
+      <anio>2025</anio>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Misterio</genero>
+      </generos>
+      <calificacion_critica>8.7</calificacion_critica>
+      <duracion_min>117</duracion_min>
+      <director id="P2" premio="Saturn">Tomas Ibarra</director>
+      <reparto>
+        <actor id="P13" personaje="Operadora Luz">Camila Ferrer</actor>
+        <actor id="P14" personaje="Teniente Barrios">Iván Medina</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="4K-HDR" codec="AV1"/>
+        <audio idioma="es-MX" formato="Dolby Atmos"/>
+        <audio idioma="pt-BR" formato="5.1"/>
+      </especificaciones>
+    </pelicula>
+  </distribuidora>
+
+  <distribuidora nombre="Nebula Studios" pais="US">
+    <pelicula id="M2">
+      <titulo>Sombras Ciberneticas</titulo>
+      <anio>2025</anio>
+      <idioma_original>en</idioma_original>
+      <clasificacion edad="B15"/>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Thriller</genero>
+      </generos>
+      <calificacion_critica>7.9</calificacion_critica>
+      <duracion_min>133</duracion_min>
+      <director id="P3">Kenji Morita</director>
+      <reparto>
+        <actor id="P15" personaje="Agente Kade">Lucas Bennett</actor>
+        <actor id="P16" personaje="Yumi">Aiko Tanaka</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="4K-HDR" codec="HEVC"/>
+        <audio idioma="en-US" formato="Dolby Atmos"/>
+        <audio idioma="ja-JP" formato="5.1"/>
+      </especificaciones>
+    </pelicula>
+
+    <pelicula id="M9">
+      <titulo>Neon Tokio</titulo>
+      <anio>2026</anio>
+      <idioma_original>ja</idioma_original>
+      <clasificacion edad="B"/>
+      <generos>
+        <genero>Sci-Fi</genero>
+        <genero>Accion</genero>
+      </generos>
+      <calificacion_critica>6.9</calificacion_critica>
+      <duracion_min>109</duracion_min>
+      <director id="P3" premio="Annie">Kenji Morita</director>
+      <reparto>
+        <actor id="P16" personaje="Rei">Aiko Tanaka</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="4K-HDR" codec="HEVC"/>
+        <audio idioma="ja-JP" formato="5.1"/>
+        <audio idioma="en-US" formato="5.1"/>
+      </especificaciones>
+    </pelicula>
+  </distribuidora>
+
+  <distribuidora nombre="Pacifico Distribucion" pais="MX">
+    <pelicula id="M4">
+      <titulo>Ecos del Abismo</titulo>
+      <anio>2022</anio>
+      <clasificacion edad="B15"/>
+      <sinopsis>Un equipo de buzos investiga señales que vienen del fondo de una fosa marina.</sinopsis>
+      <generos>
+        <genero>Thriller</genero>
+        <genero>Misterio</genero>
+      </generos>
+      <calificacion_critica>7.2</calificacion_critica>
+      <duracion_min>104</duracion_min>
+      <director id="P2" premio="Ariel">Tomas Ibarra</director>
+      <reparto>
+        <actor id="P17" personaje="Buzo Salas">Andrés Cuevas</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="4K-HDR" codec="HEVC"/>
+        <audio idioma="es-MX" formato="5.1"/>
+      </especificaciones>
+    </pelicula>
+
+    <pelicula id="M5">
+      <titulo>Ciudad de Cristal</titulo>
+      <anio>2024</anio>
+      <clasificacion edad="B"/>
+      <sinopsis>Una arquitecta descubre que los edificios de su ciudad ocultan un secreto.</sinopsis>
+      <generos>
+        <genero>Thriller</genero>
+        <genero>Drama</genero>
+      </generos>
+      <calificacion_critica>6.8</calificacion_critica>
+      <duracion_min>98</duracion_min>
+      <director id="P4">Lucia Varela</director>
+      <reparto>
+        <actor id="P18" personaje="Inés">Paula Montes</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="1080p" codec="H.264"/>
+        <audio idioma="es-MX" formato="Stereo"/>
+      </especificaciones>
+    </pelicula>
+
+    <pelicula id="M10">
+      <titulo>Mareas de Plata</titulo>
+      <anio>2020</anio>
+      <clasificacion edad="A"/>
+      <sinopsis>Dos hermanos reconstruyen el negocio pesquero de su familia en Veracruz.</sinopsis>
+      <generos>
+        <genero>Drama</genero>
+        <genero>Romance</genero>
+      </generos>
+      <calificacion_critica>8.3</calificacion_critica>
+      <duracion_min>121</duracion_min>
+      <director id="P4" premio="Ariel">Lucia Varela</director>
+      <reparto>
+        <actor id="P18" personaje="Elena">Paula Montes</actor>
+        <actor id="P19" personaje="Tomás">Jorge Lara</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="1080p" codec="H.264"/>
+        <audio idioma="es-MX" formato="5.1"/>
+      </especificaciones>
+    </pelicula>
+  </distribuidora>
+
+  <distribuidora nombre="Andes Media" pais="CO">
+    <pelicula id="M7">
+      <titulo>Raices del Desierto</titulo>
+      <anio>2021</anio>
+      <generos>
+        <genero>Drama</genero>
+      </generos>
+      <calificacion_critica>7.5</calificacion_critica>
+      <duracion_min>112</duracion_min>
+      <director id="P5" premio="Goya">Martin Quiroga</director>
+      <reparto>
+        <actor id="P20" personaje="Abuela Rosa">Teresa Galindo</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="4K-SDR"/>
+        <audio idioma="es-ES" formato="5.1"/>
+        <subtitulos idioma="es-MX"/>
+      </especificaciones>
+    </pelicula>
+
+    <pelicula id="M8">
+      <titulo>El Ultimo Guardian</titulo>
+      <anio>2023</anio>
+      <generos>
+        <genero>Accion</genero>
+        <genero>Aventura</genero>
+      </generos>
+      <calificacion_critica>7.8</calificacion_critica>
+      <duracion_min>136</duracion_min>
+      <director id="P6">Sebastian Rengifo</director>
+      <reparto>
+        <actor id="P11" personaje="Guardián Ares">Daniel Ortega</actor>
+        <actor id="P13" personaje="Nara">Camila Ferrer</actor>
+      </reparto>
+      <especificaciones>
+        <video resolucion="4K-HDR"/>
+        <audio idioma="es-MX" formato="Dolby Atmos"/>
+        <audio idioma="en-US" formato="Dolby Atmos"/>
+        <subtitulos idioma="pt-BR"/>
+      </especificaciones>
+    </pelicula>
+  </distribuidora>
+
+</catalogo_sindicacion>
