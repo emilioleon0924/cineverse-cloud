@@ -8,11 +8,10 @@ Capturas y salidas de ejecución. Nombre sugerido: `m<módulo>_<nn>_<descripcion
 | `m1_02_xpath2.png` | XPath 2: directores con premio en Sci-Fi |
 | `m1_03_flwor.png` | XQuery FLWOR: 6 documentos ordenados por año |
 | `m1_04_flwor_documento.png` | XQuery FLWOR: estructura de un documento JSON |
-| `m2_01_elemmatch.png` | Consulta con `$elemMatch` |
-| `m2_02_push_slice.png` | `$push` + `$each` + `$slice` |
-| `m2_03_top5_lookup.png` | Top 5 por minutos (`$lookup`) |
-| `m2_04_genero_unwind.png` | Conteo y promedio por género (`$unwind`) |
-| `m2_05_explain.png` | COLLSCAN → IXSCAN con `explain('executionStats')` |
+| `m2_01_carga.png` | Carga de users, media_catalog y playback_sessions |
+| `m2_02_crud.png` | `$elemMatch` y `$push` + `$each` + `$slice` |
+| `m2_03_agregaciones.png` | Top 5 con `$lookup` y promedio por género con `$unwind` |
+| `m2_04_explain.png` | COLLSCAN → IXSCAN con `explain('executionStats')` |
 | `m3_01_grafo.png` | Grafo completo en Neo4j Browser |
 | `m3_02_recomendacion.png` | Recomendación social |
 | `m3_03_shortestpath.png` | Camino mínimo |

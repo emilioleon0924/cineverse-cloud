@@ -142,6 +142,7 @@
       <especificaciones>
         <video resolucion="4K-HDR" codec="HEVC"/>
         <audio idioma="es-MX" formato="5.1"/>
+        <audio idioma="en-US" formato="Dolby Atmos"/>
       </especificaciones>
     </pelicula>
 

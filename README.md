@@ -85,7 +85,7 @@ Cada carpeta tiene un README con la checklist de lo que pide la especificación.
 ## Estado
 
 - [x] Módulo 1 — XML, XPath y XQuery
-- [ ] Módulo 2 — MongoDB y MQL
+- [x] Módulo 2 — MongoDB y MQL
 - [ ] Módulo 3 — Neo4j y Cypher
 - [ ] Módulo 4 — Sharding, Replica Set y CAP
 - [ ] Módulo 5 — Integración y demostración

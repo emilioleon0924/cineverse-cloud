@@ -52,7 +52,7 @@ catalogo_sindicacion @fecha
 | M1 | Odisea Interestelar | 2024 | Aurora Films | Sci-Fi, Aventura | 8.4 | 4K-HDR | es-MX, en-US | Elena Rostova (Hugo) |
 | M2 | Sombras Ciberneticas | 2025 | Nebula Studios | Sci-Fi, Thriller | 7.9 | 4K-HDR | en-US, ja-JP | Kenji Morita (—) |
 | M3 | Horizonte Cero | 2023 | Aurora Films | Sci-Fi, Drama | 8.1 | 1080p | es-MX, en-US | Elena Rostova (Nebula) |
-| M4 | Ecos del Abismo | 2022 | Pacifico Distribucion | Thriller, Misterio | 7.2 | 4K-HDR | es-MX | Tomas Ibarra (Ariel) |
+| M4 | Ecos del Abismo | 2022 | Pacifico Distribucion | Thriller, Misterio | 7.2 | 4K-HDR | es-MX, en-US | Tomas Ibarra (Ariel) |
 | M5 | Ciudad de Cristal | 2024 | Pacifico Distribucion | Thriller, Drama | 6.8 | 1080p | es-MX | Lucia Varela (—) |
 | M6 | La Ultima Frecuencia | 2025 | Aurora Films | Sci-Fi, Misterio | 8.7 | 4K-HDR | es-MX, pt-BR | Tomas Ibarra (Saturn) |
 | M7 | Raices del Desierto | 2021 | Andes Media | Drama | 7.5 | 4K-SDR | es-ES | Martin Quiroga (Goya) |
