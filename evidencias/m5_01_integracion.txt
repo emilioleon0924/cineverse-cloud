@@ -1,0 +1,15 @@
+Comando: ./run.sh m5 M1
+
+== Módulo 5 · integración XML → MongoDB → Neo4j
+[XML] Odisea Interestelar (2024) - Aurora Films
+[MongoDB] media_catalog <- M1 (actualizada)
+  Verificado: 2 actores, 2 pistas de audio, 142 minutos
+[Neo4j] (:Movie {id: 'M1'}) creada o actualizada
+  BELONGS_TO: Sci-Fi, Aventura; DIRECTED: Elena Rostova
+
+[Neo4j] Recomendaciones para U1:
+  - Odisea Interestelar (por Ana, 5.0)
+  - Ecos del Abismo (por Sofia, 4.8)
+  - Horizonte Cero (por Fernanda, 4.8)
+
+[OK] Flujo XML -> MongoDB -> Neo4j -> recomendación completado

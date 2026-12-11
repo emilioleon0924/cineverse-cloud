@@ -1,0 +1,35 @@
+Comando: ./run.sh m3
+
+== Módulo 3 · cineverse_graph.cypher
+etiqueta, nodos
+"Genre", 7
+"Movie", 10
+"Person", 6
+"User", 10
+relacion, total
+"BELONGS_TO", 19
+"DIRECTED", 10
+"FOLLOWS", 12
+"RATED", 19
+"WATCHED", 24
+recomendacion, recomendado_por, calificacion
+"Odisea Interestelar", "Ana", 5.0
+"Ecos del Abismo", "Sofia", 4.8
+"Horizonte Cero", "Fernanda", 4.8
+ruta, grados_separacion
+["Gabriel", "Andrea", "Carlos", "Sofia", "Diego"], 4
+ruta, relaciones, grados_separacion
+["Carlos", "Ana", "Mateo", "Neon Tokio"], ["FOLLOWS", "FOLLOWS", "RATED"], 3
+recomendacion, recomendado_por, calificacion
+"Horizonte Cero", "Fernanda", 4.8
+"Ecos del Abismo", "Sofia", 4.8
+"Odisea Interestelar", "Ana", 5.0
+Plan: "PROFILE"
+Statement: "READ_ONLY"
+Version: "5"
+Planner: "COST"
+Runtime: "SLOTTED"
+Time: 2
+DbHits: 102
+Rows: 3
+Memory (Bytes): 984
